@@ -4096,6 +4096,158 @@
       "portfolioValueCents": 144732,
       "netExternalContributionsCents": 215828,
       "note": "Official market-close snapshot. Reconciled from published shares × confirmed closes: 12.12×$85.39 + 13.7×$15.50 + 59×$1.06 + 1×$137.50 = $1,447.32 (cash $0.00)."
+    },
+    {
+      "id": "mo-2026-12-02-close",
+      "timestamp": "2026-12-02T16:00:00-05:00",
+      "timezone": "America/New_York",
+      "valuationType": "market_close",
+      "prices": {
+        "BTCUSD": 5950365,
+        "MSTR": 8397,
+        "ASST": 1464,
+        "MPJPY": 105,
+        "SPY": 73886,
+        "GLD": 33541,
+        "SPCX": 13987
+      },
+      "sources": {
+        "BTCUSD": {
+          "name": "Coinbase Exchange BTC-USD 1-minute candle",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+          "observedAt": "2026-12-02T21:00:00.000Z",
+          "retrievedAt": "2026-12-03T21:08:10.587Z",
+          "fallbackUsed": false,
+          "note": "Exact 4:00 p.m. Eastern one-minute candle close $59,503.65"
+        },
+        "MSTR": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?interval=1d&range=1mo",
+          "observedAt": "2026-12-02T16:00:00-05:00",
+          "retrievedAt": "2026-12-03T21:08:10.588Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $83.97"
+        },
+        "ASST": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASST?interval=1d&range=1mo",
+          "observedAt": "2026-12-02T16:00:00-05:00",
+          "retrievedAt": "2026-12-03T21:08:10.609Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $14.64"
+        },
+        "MPJPY": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MPJPY?interval=1d&range=1mo",
+          "observedAt": "2026-12-02T16:00:00-05:00",
+          "retrievedAt": "2026-12-03T21:08:10.610Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $1.05"
+        },
+        "SPY": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=1mo",
+          "observedAt": "2026-12-02T16:00:00-05:00",
+          "retrievedAt": "2026-12-03T21:08:10.611Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $738.86"
+        },
+        "GLD": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?interval=1d&range=1mo",
+          "observedAt": "2026-12-02T16:00:00-05:00",
+          "retrievedAt": "2026-12-03T21:08:10.611Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $335.41"
+        },
+        "SPCX": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPCX?interval=1d&range=1mo",
+          "observedAt": "2026-12-02T16:00:00-05:00",
+          "retrievedAt": "2026-12-03T21:08:10.612Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $139.87"
+        }
+      },
+      "portfolioValueCents": 142011,
+      "netExternalContributionsCents": 215828,
+      "note": "Official market-close snapshot. Reconciled from published shares × confirmed closes: 12.12×$83.97 + 13.7×$14.64 + 59×$1.05 + 1×$139.87 = $1,420.11 (cash $0.00)."
+    },
+    {
+      "id": "mo-2026-12-03-close",
+      "timestamp": "2026-12-03T16:00:00-05:00",
+      "timezone": "America/New_York",
+      "valuationType": "market_close",
+      "prices": {
+        "BTCUSD": 5262163,
+        "MSTR": 7096,
+        "ASST": 1173,
+        "MPJPY": 91,
+        "SPY": 73927,
+        "GLD": 34270,
+        "SPCX": 13874
+      },
+      "sources": {
+        "BTCUSD": {
+          "name": "Coinbase Exchange BTC-USD 1-minute candle",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+          "observedAt": "2026-12-03T21:00:00.000Z",
+          "retrievedAt": "2026-12-03T21:08:10.863Z",
+          "fallbackUsed": false,
+          "note": "Exact 4:00 p.m. Eastern one-minute candle close $52,621.63"
+        },
+        "MSTR": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?interval=1d&range=1mo",
+          "observedAt": "2026-12-03T16:00:00-05:00",
+          "retrievedAt": "2026-12-03T21:08:10.863Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $70.96"
+        },
+        "ASST": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASST?interval=1d&range=1mo",
+          "observedAt": "2026-12-03T16:00:00-05:00",
+          "retrievedAt": "2026-12-03T21:08:10.864Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $11.73"
+        },
+        "MPJPY": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MPJPY?interval=1d&range=1mo",
+          "observedAt": "2026-12-03T16:00:00-05:00",
+          "retrievedAt": "2026-12-03T21:08:10.864Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $0.91"
+        },
+        "SPY": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=1mo",
+          "observedAt": "2026-12-03T16:00:00-05:00",
+          "retrievedAt": "2026-12-03T21:08:10.864Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $739.27"
+        },
+        "GLD": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?interval=1d&range=1mo",
+          "observedAt": "2026-12-03T16:00:00-05:00",
+          "retrievedAt": "2026-12-03T21:08:10.864Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $342.70"
+        },
+        "SPCX": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPCX?interval=1d&range=1mo",
+          "observedAt": "2026-12-03T16:00:00-05:00",
+          "retrievedAt": "2026-12-03T21:08:10.864Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $138.74"
+        }
+      },
+      "portfolioValueCents": 121317,
+      "netExternalContributionsCents": 215828,
+      "note": "Official market-close snapshot. Reconciled from published shares × confirmed closes: 12.12×$70.96 + 13.7×$11.73 + 59×$0.91 + 1×$138.74 = $1,213.17 (cash $0.00)."
     }
   ],
   "notes": [

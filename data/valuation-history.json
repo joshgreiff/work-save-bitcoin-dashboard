@@ -1143,6 +1143,11 @@
       }
     },
     {
+      "sourceName": "Coinbase + Yahoo Finance chart",
+      "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+      "retrievedAt": "2026-12-02T16:59:16.465Z",
+      "manual": false,
+      "note": "Official market-close snapshot. Portfolio $1,447.32 reconciled from published shares × confirmed closes.",
       "id": "vh-2026-12-01-close",
       "asOf": "2026-12-01T16:00:00-05:00",
       "session": "close",
@@ -1150,18 +1155,55 @@
       "portfolioValueCents": 144732,
       "prices": {
         "BTCUSD": 6033087,
+        "SPY": 73905,
+        "GLD": 33062,
         "MSTR": 8539,
         "ASST": 1550,
         "MPJPY": 106,
-        "SPY": 73905,
-        "GLD": 33062,
         "SPCX": 13750
+      }
+    },
+    {
+      "sourceName": "Coinbase + Yahoo Finance chart",
+      "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+      "retrievedAt": "2026-12-03T21:08:10.587Z",
+      "manual": false,
+      "note": "Official market-close snapshot. Portfolio $1,420.11 reconciled from published shares × confirmed closes.",
+      "id": "vh-2026-12-02-close",
+      "asOf": "2026-12-02T16:00:00-05:00",
+      "session": "close",
+      "valuationType": "market_close",
+      "portfolioValueCents": 142011,
+      "prices": {
+        "BTCUSD": 5950365,
+        "SPY": 73886,
+        "GLD": 33541,
+        "MSTR": 8397,
+        "ASST": 1464,
+        "MPJPY": 105,
+        "SPCX": 13987
+      }
+    },
+    {
+      "id": "vh-2026-12-03-close",
+      "asOf": "2026-12-03T16:00:00-05:00",
+      "session": "close",
+      "valuationType": "market_close",
+      "portfolioValueCents": 121317,
+      "prices": {
+        "BTCUSD": 5262163,
+        "MSTR": 7096,
+        "ASST": 1173,
+        "MPJPY": 91,
+        "SPY": 73927,
+        "GLD": 34270,
+        "SPCX": 13874
       },
       "sourceName": "Coinbase + Yahoo Finance chart",
       "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
-      "retrievedAt": "2026-12-02T16:59:16.465Z",
+      "retrievedAt": "2026-12-03T21:08:10.863Z",
       "manual": false,
-      "note": "Official market-close snapshot. Portfolio $1,447.32 reconciled from published shares × confirmed closes."
+      "note": "Official market-close snapshot. Portfolio $1,213.17 reconciled from published shares × confirmed closes."
     }
   ]
 }
