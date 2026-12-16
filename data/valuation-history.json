@@ -1332,6 +1332,11 @@
       }
     },
     {
+      "sourceName": "Coinbase + Yahoo Finance chart",
+      "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+      "retrievedAt": "2026-12-15T15:37:11.378Z",
+      "manual": false,
+      "note": "Official market-close snapshot. Portfolio $1,021.15 reconciled from published shares × confirmed closes.",
       "id": "vh-2026-12-14-close",
       "asOf": "2026-12-14T16:00:00-05:00",
       "session": "close",
@@ -1339,18 +1344,34 @@
       "portfolioValueCents": 102115,
       "prices": {
         "BTCUSD": 4638633,
+        "SPY": 69743,
+        "GLD": 33536,
         "MSTR": 5905,
         "ASST": 834,
         "MPJPY": 75,
-        "SPY": 69743,
-        "GLD": 33536,
         "SPCX": 14695
+      }
+    },
+    {
+      "id": "vh-2026-12-15-close",
+      "asOf": "2026-12-15T16:00:00-05:00",
+      "session": "close",
+      "valuationType": "market_close",
+      "portfolioValueCents": 99432,
+      "prices": {
+        "BTCUSD": 4534210,
+        "MSTR": 5676,
+        "ASST": 824,
+        "MPJPY": 75,
+        "SPY": 68857,
+        "GLD": 33913,
+        "SPCX": 14925
       },
       "sourceName": "Coinbase + Yahoo Finance chart",
       "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
-      "retrievedAt": "2026-12-15T15:37:11.378Z",
+      "retrievedAt": "2026-12-16T09:36:23.983Z",
       "manual": false,
-      "note": "Official market-close snapshot. Portfolio $1,021.15 reconciled from published shares × confirmed closes."
+      "note": "Official market-close snapshot. Portfolio $994.32 reconciled from published shares × confirmed closes. MPJPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close."
     }
   ]
 }
