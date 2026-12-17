@@ -1353,6 +1353,11 @@
       }
     },
     {
+      "sourceName": "Coinbase + Yahoo Finance chart",
+      "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+      "retrievedAt": "2026-12-16T09:36:23.983Z",
+      "manual": false,
+      "note": "Official market-close snapshot. Portfolio $994.32 reconciled from published shares × confirmed closes. MPJPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close.",
       "id": "vh-2026-12-15-close",
       "asOf": "2026-12-15T16:00:00-05:00",
       "session": "close",
@@ -1360,18 +1365,34 @@
       "portfolioValueCents": 99432,
       "prices": {
         "BTCUSD": 4534210,
+        "SPY": 68857,
+        "GLD": 33913,
         "MSTR": 5676,
         "ASST": 824,
         "MPJPY": 75,
-        "SPY": 68857,
-        "GLD": 33913,
         "SPCX": 14925
+      }
+    },
+    {
+      "id": "vh-2026-12-16-close",
+      "asOf": "2026-12-16T16:00:00-05:00",
+      "session": "close",
+      "valuationType": "market_close",
+      "portfolioValueCents": 95194,
+      "prices": {
+        "BTCUSD": 4368866,
+        "MSTR": 5363,
+        "ASST": 815,
+        "MPJPY": 73,
+        "SPY": 69615,
+        "GLD": 33509,
+        "SPCX": 14721
       },
       "sourceName": "Coinbase + Yahoo Finance chart",
       "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
-      "retrievedAt": "2026-12-16T09:36:23.983Z",
+      "retrievedAt": "2026-12-17T01:53:59.893Z",
       "manual": false,
-      "note": "Official market-close snapshot. Portfolio $994.32 reconciled from published shares × confirmed closes. MPJPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close."
+      "note": "Official market-close snapshot. Portfolio $951.94 reconciled from published shares × confirmed closes. MPJPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close."
     }
   ]
 }

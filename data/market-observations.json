@@ -4856,6 +4856,82 @@
       "portfolioValueCents": 99432,
       "netExternalContributionsCents": 215828,
       "note": "Official market-close snapshot. Reconciled from published shares × confirmed closes: 12.12×$56.76 + 13.7×$8.24 + 59×$0.75 + 1×$149.25 = $994.32 (cash $0.00). MPJPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close."
+    },
+    {
+      "id": "mo-2026-12-16-close",
+      "timestamp": "2026-12-16T16:00:00-05:00",
+      "timezone": "America/New_York",
+      "valuationType": "market_close",
+      "prices": {
+        "BTCUSD": 4368866,
+        "MSTR": 5363,
+        "ASST": 815,
+        "MPJPY": 73,
+        "SPY": 69615,
+        "GLD": 33509,
+        "SPCX": 14721
+      },
+      "sources": {
+        "BTCUSD": {
+          "name": "Coinbase Exchange BTC-USD 1-minute candle",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+          "observedAt": "2026-12-16T21:00:00.000Z",
+          "retrievedAt": "2026-12-17T01:53:59.893Z",
+          "fallbackUsed": false,
+          "note": "Exact 4:00 p.m. Eastern one-minute candle close $43,688.66"
+        },
+        "MSTR": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?interval=1d&range=1mo",
+          "observedAt": "2026-12-16T16:00:00-05:00",
+          "retrievedAt": "2026-12-17T01:53:59.893Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $53.63 (chart regularMarketPrice; daily bar not yet published)"
+        },
+        "ASST": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASST?interval=1d&range=1mo",
+          "observedAt": "2026-12-16T16:00:00-05:00",
+          "retrievedAt": "2026-12-17T01:53:59.917Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $8.15 (chart regularMarketPrice; daily bar not yet published)"
+        },
+        "MPJPY": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MPJPY?interval=1d&range=1mo",
+          "observedAt": "2026-12-16T16:00:00-05:00",
+          "retrievedAt": "2026-12-17T01:53:59.918Z",
+          "fallbackUsed": true,
+          "note": "MPJPY prior close carried forward due to no reported session print. Carried 2026-12-15 unadjusted close $0.73."
+        },
+        "SPY": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=1mo",
+          "observedAt": "2026-12-16T16:00:00-05:00",
+          "retrievedAt": "2026-12-17T01:53:59.920Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $696.15 (chart regularMarketPrice; daily bar not yet published)"
+        },
+        "GLD": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?interval=1d&range=1mo",
+          "observedAt": "2026-12-16T16:00:00-05:00",
+          "retrievedAt": "2026-12-17T01:53:59.921Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $335.09 (chart regularMarketPrice; daily bar not yet published)"
+        },
+        "SPCX": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPCX?interval=1d&range=1mo",
+          "observedAt": "2026-12-16T16:00:00-05:00",
+          "retrievedAt": "2026-12-17T01:53:59.922Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $147.21 (chart regularMarketPrice; daily bar not yet published)"
+        }
+      },
+      "portfolioValueCents": 95194,
+      "netExternalContributionsCents": 215828,
+      "note": "Official market-close snapshot. Reconciled from published shares × confirmed closes: 12.12×$53.63 + 13.7×$8.15 + 59×$0.73 + 1×$147.21 = $951.94 (cash $0.00). MPJPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close."
     }
   ],
   "notes": [
