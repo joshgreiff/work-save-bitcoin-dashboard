@@ -5008,6 +5008,82 @@
       "portfolioValueCents": 103627,
       "netExternalContributionsCents": 215828,
       "note": "Official market-close snapshot. Reconciled from published shares × confirmed closes: 12.12×$58.80 + 13.7×$9.18 + 59×$0.77 + 1×$152.41 = $1,036.27 (cash $0.00)."
+    },
+    {
+      "id": "mo-2026-12-18-close",
+      "timestamp": "2026-12-18T16:00:00-05:00",
+      "timezone": "America/New_York",
+      "valuationType": "market_close",
+      "prices": {
+        "BTCUSD": 4560948,
+        "MSTR": 5915,
+        "ASST": 940,
+        "MPJPY": 77,
+        "SPY": 72739,
+        "GLD": 33399,
+        "SPCX": 15400
+      },
+      "sources": {
+        "BTCUSD": {
+          "name": "Coinbase Exchange BTC-USD 1-minute candle",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+          "observedAt": "2026-12-18T21:00:00.000Z",
+          "retrievedAt": "2026-12-19T00:50:36.967Z",
+          "fallbackUsed": false,
+          "note": "Exact 4:00 p.m. Eastern one-minute candle close $45,609.48"
+        },
+        "MSTR": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?interval=1d&range=1mo",
+          "observedAt": "2026-12-18T16:00:00-05:00",
+          "retrievedAt": "2026-12-19T00:50:36.967Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $59.15"
+        },
+        "ASST": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASST?interval=1d&range=1mo",
+          "observedAt": "2026-12-18T16:00:00-05:00",
+          "retrievedAt": "2026-12-19T00:50:36.990Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $9.40"
+        },
+        "MPJPY": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MPJPY?interval=1d&range=1mo",
+          "observedAt": "2026-12-18T16:00:00-05:00",
+          "retrievedAt": "2026-12-19T00:50:36.991Z",
+          "fallbackUsed": true,
+          "note": "MPJPY prior close carried forward due to no reported session print. Carried 2026-12-17 unadjusted close $0.77."
+        },
+        "SPY": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=1mo",
+          "observedAt": "2026-12-18T16:00:00-05:00",
+          "retrievedAt": "2026-12-19T00:50:36.992Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $727.39"
+        },
+        "GLD": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?interval=1d&range=1mo",
+          "observedAt": "2026-12-18T16:00:00-05:00",
+          "retrievedAt": "2026-12-19T00:50:36.993Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $333.99"
+        },
+        "SPCX": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPCX?interval=1d&range=1mo",
+          "observedAt": "2026-12-18T16:00:00-05:00",
+          "retrievedAt": "2026-12-19T00:50:36.994Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $154.00"
+        }
+      },
+      "portfolioValueCents": 104511,
+      "netExternalContributionsCents": 215828,
+      "note": "Official market-close snapshot. Reconciled from published shares × confirmed closes: 12.12×$59.15 + 13.7×$9.40 + 59×$0.77 + 1×$154.00 = $1,045.11 (cash $0.00). MPJPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close."
     }
   ],
   "notes": [
