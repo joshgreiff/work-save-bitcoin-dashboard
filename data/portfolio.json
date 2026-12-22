@@ -4,17 +4,16 @@
   "inceptionPublishedAt": "2026-09-16T08:00:00-04:00",
   "inceptionValuationAt": "2026-09-16T08:00:00-04:00",
   "startingPortfolioValueCents": 199991,
-  "currentValuationAt": "2026-12-18T16:00:00-05:00",
-  "currentPortfolioValueCents": 104511,
+  "currentValuationAt": "2026-12-21T16:00:00-05:00",
+  "currentPortfolioValueCents": 102988,
   "cashBalanceCents": 0,
   "dataQuality": "confirmed",
   "notes": [
-    "Official current valuation is the December 18, 2026 4:00 p.m. Eastern regular-market close: $1,045.11.",
-    "Reconciled from published shares × confirmed closes: 12.12×$59.15 + 13.7×$9.40 + 59×$0.77 + 1×$154.00 = $1,045.11 (cash $0.00).",
-    "MPJPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close.",
+    "Official current valuation is the December 21, 2026 4:00 p.m. Eastern regular-market close: $1,029.88.",
+    "Reconciled from published shares × confirmed closes: 12.12×$57.98 + 13.7×$9.40 + 59×$0.79 + 1×$151.77 = $1,029.88 (cash $0.00).",
     "Episode 1 remains the inception snapshot at $1,999.91 (8:00 a.m. Eastern on September 16).",
-    "Recorded since Episode 1 through the December 18, 2026 close: personal contribution of $158.37 (2026-10-02); bought 1 SPCX at $158.37 (2026-10-02). Contributions are excluded from investment P&L.",
-    "Investment P&L at December 18, 2026 close: -$1,113.17 (-51.58% vs net external contributions).",
+    "Recorded since Episode 1 through the December 21, 2026 close: personal contribution of $158.37 (2026-10-02); bought 1 SPCX at $158.37 (2026-10-02). Contributions are excluded from investment P&L.",
+    "Investment P&L at December 21, 2026 close: -$1,128.40 (-52.28% vs net external contributions).",
     "cashBalanceCents remains 0 pending a confirmed regular-session cash figure. Do not treat brokerage buying power as cash."
   ],
   "positions": [
@@ -24,8 +23,8 @@
       "assetClass": "common_equity",
       "shares": 12.12,
       "lookThroughEligible": true,
-      "priceCents": 5915,
-      "marketValueCents": 71690,
+      "priceCents": 5798,
+      "marketValueCents": 70272,
       "costBasisCents": null
     },
     {
@@ -46,8 +45,8 @@
       "lookThroughEligible": true,
       "underlyingTicker": "3350",
       "adrRatio": 1,
-      "priceCents": 77,
-      "marketValueCents": 4543,
+      "priceCents": 79,
+      "marketValueCents": 4661,
       "costBasisCents": null
     },
     {
@@ -56,8 +55,8 @@
       "assetClass": "common_equity",
       "shares": 1,
       "lookThroughEligible": false,
-      "priceCents": 15400,
-      "marketValueCents": 15400,
+      "priceCents": 15177,
+      "marketValueCents": 15177,
       "costBasisCents": 15837
     }
   ],

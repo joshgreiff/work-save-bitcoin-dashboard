@@ -1416,6 +1416,11 @@
       }
     },
     {
+      "sourceName": "Coinbase + Yahoo Finance chart",
+      "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+      "retrievedAt": "2026-12-19T00:50:36.967Z",
+      "manual": false,
+      "note": "Official market-close snapshot. Portfolio $1,045.11 reconciled from published shares × confirmed closes. MPJPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close.",
       "id": "vh-2026-12-18-close",
       "asOf": "2026-12-18T16:00:00-05:00",
       "session": "close",
@@ -1423,18 +1428,34 @@
       "portfolioValueCents": 104511,
       "prices": {
         "BTCUSD": 4560948,
+        "SPY": 72739,
+        "GLD": 33399,
         "MSTR": 5915,
         "ASST": 940,
         "MPJPY": 77,
-        "SPY": 72739,
-        "GLD": 33399,
         "SPCX": 15400
+      }
+    },
+    {
+      "id": "vh-2026-12-21-close",
+      "asOf": "2026-12-21T16:00:00-05:00",
+      "session": "close",
+      "valuationType": "market_close",
+      "portfolioValueCents": 102988,
+      "prices": {
+        "BTCUSD": 4466401,
+        "MSTR": 5798,
+        "ASST": 940,
+        "MPJPY": 79,
+        "SPY": 73148,
+        "GLD": 33129,
+        "SPCX": 15177
       },
       "sourceName": "Coinbase + Yahoo Finance chart",
       "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
-      "retrievedAt": "2026-12-19T00:50:36.967Z",
+      "retrievedAt": "2026-12-22T02:50:39.827Z",
       "manual": false,
-      "note": "Official market-close snapshot. Portfolio $1,045.11 reconciled from published shares × confirmed closes. MPJPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close."
+      "note": "Official market-close snapshot. Portfolio $1,029.88 reconciled from published shares × confirmed closes."
     }
   ]
 }
