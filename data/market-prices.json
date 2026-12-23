@@ -2,93 +2,93 @@
   "prices": [
     {
       "symbol": "BTCUSD",
-      "asOf": "2026-12-21T16:00:00-05:00",
-      "priceCents": 4466401,
+      "asOf": "2026-12-22T16:00:00-05:00",
+      "priceCents": 4684657,
       "sourceName": "Coinbase Exchange BTC-USD 1-minute candle",
       "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
-      "retrievedAt": "2026-12-22T02:50:39.827Z",
+      "retrievedAt": "2026-12-23T01:38:18.057Z",
       "manual": false,
-      "note": "Exact 4:00 p.m. Eastern one-minute candle close $44,664.01."
+      "note": "Exact 4:00 p.m. Eastern one-minute candle close $46,846.57."
     },
     {
       "symbol": "SPY",
-      "asOf": "2026-12-21T16:00:00-05:00",
-      "priceCents": 73148,
+      "asOf": "2026-12-22T16:00:00-05:00",
+      "priceCents": 72870,
       "sourceName": "Yahoo Finance chart unadjusted daily close",
       "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=1mo",
-      "retrievedAt": "2026-12-22T02:50:39.859Z",
+      "retrievedAt": "2026-12-23T01:38:18.082Z",
       "manual": false,
-      "note": "Unadjusted regular-session close $731.48."
+      "note": "Unadjusted regular-session close $728.70 (chart regularMarketPrice; daily bar not yet published)."
     },
     {
       "symbol": "GLD",
-      "asOf": "2026-12-21T16:00:00-05:00",
-      "priceCents": 33129,
+      "asOf": "2026-12-22T16:00:00-05:00",
+      "priceCents": 32968,
       "sourceName": "Yahoo Finance chart unadjusted daily close",
       "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?interval=1d&range=1mo",
-      "retrievedAt": "2026-12-22T02:50:39.860Z",
+      "retrievedAt": "2026-12-23T01:38:18.083Z",
       "manual": false,
-      "note": "Unadjusted regular-session close $331.29."
+      "note": "Unadjusted regular-session close $329.68 (chart regularMarketPrice; daily bar not yet published)."
     },
     {
       "symbol": "MSTR",
-      "asOf": "2026-12-21T16:00:00-05:00",
-      "priceCents": 5798,
+      "asOf": "2026-12-22T16:00:00-05:00",
+      "priceCents": 6151,
       "sourceName": "Yahoo Finance chart unadjusted daily close",
       "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?interval=1d&range=1mo",
-      "retrievedAt": "2026-12-22T02:50:39.827Z",
+      "retrievedAt": "2026-12-23T01:38:18.058Z",
       "manual": false,
-      "note": "Unadjusted regular-session close $57.98."
+      "note": "Unadjusted regular-session close $61.51 (chart regularMarketPrice; daily bar not yet published)."
     },
     {
       "symbol": "ASST",
-      "asOf": "2026-12-21T16:00:00-05:00",
-      "priceCents": 940,
+      "asOf": "2026-12-22T16:00:00-05:00",
+      "priceCents": 1080,
       "sourceName": "Yahoo Finance chart unadjusted daily close",
       "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/ASST?interval=1d&range=1mo",
-      "retrievedAt": "2026-12-22T02:50:39.857Z",
+      "retrievedAt": "2026-12-23T01:38:18.080Z",
       "manual": false,
-      "note": "Unadjusted regular-session close $9.40."
+      "note": "Unadjusted regular-session close $10.80 (chart regularMarketPrice; daily bar not yet published)."
     },
     {
       "symbol": "MPJPY",
-      "asOf": "2026-12-21T16:00:00-05:00",
+      "asOf": "2026-12-22T16:00:00-05:00",
       "priceCents": 79,
       "sourceName": "Yahoo Finance chart unadjusted daily close",
       "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/MPJPY?interval=1d&range=1mo",
-      "retrievedAt": "2026-12-22T02:50:39.858Z",
+      "retrievedAt": "2026-12-23T01:38:18.081Z",
       "manual": false,
-      "note": "Unadjusted regular-session close $0.79."
+      "note": "MPJPY prior close carried forward due to no reported session print. Carried 2026-12-21 unadjusted close $0.79.."
     },
     {
       "symbol": "SPCX",
-      "asOf": "2026-12-21T16:00:00-05:00",
-      "priceCents": 15177,
+      "asOf": "2026-12-22T16:00:00-05:00",
+      "priceCents": 15035,
       "sourceName": "Yahoo Finance chart unadjusted daily close",
       "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/SPCX?interval=1d&range=1mo",
-      "retrievedAt": "2026-12-22T02:50:39.861Z",
+      "retrievedAt": "2026-12-23T01:38:18.083Z",
       "manual": false,
-      "note": "Unadjusted regular-session close $151.77."
+      "note": "Unadjusted regular-session close $150.35 (chart regularMarketPrice; daily bar not yet published)."
     },
     {
       "symbol": "STRF",
-      "asOf": "2026-12-21T16:00:00-05:00",
-      "priceCents": 9299,
+      "asOf": "2026-12-22T16:00:00-05:00",
+      "priceCents": 9433,
       "sourceName": "Yahoo Finance chart unadjusted daily close",
       "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/STRF?interval=1d&range=1mo",
-      "retrievedAt": "2026-12-22T02:50:40.290Z",
+      "retrievedAt": "2026-12-23T01:38:18.345Z",
       "manual": false,
-      "note": "Unadjusted regular-session close $92.99. Income-model reference price only — not a portfolio holding."
+      "note": "Unadjusted regular-session close $94.33 (chart regularMarketPrice; daily bar not yet published). Income-model reference price only — not a portfolio holding."
     },
     {
       "symbol": "STRC",
-      "asOf": "2026-12-21T16:00:00-05:00",
-      "priceCents": 9668,
+      "asOf": "2026-12-22T16:00:00-05:00",
+      "priceCents": 9836,
       "sourceName": "Yahoo Finance chart unadjusted daily close",
       "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/STRC?interval=1d&range=1mo",
-      "retrievedAt": "2026-12-22T02:50:40.291Z",
+      "retrievedAt": "2026-12-23T01:38:18.345Z",
       "manual": false,
-      "note": "Unadjusted regular-session close $96.68. Income-model reference price only — not a portfolio holding."
+      "note": "Unadjusted regular-session close $98.36 (chart regularMarketPrice; daily bar not yet published). Income-model reference price only — not a portfolio holding."
     }
   ]
 }
