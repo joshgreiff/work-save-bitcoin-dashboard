@@ -5236,6 +5236,82 @@
       "portfolioValueCents": 109042,
       "netExternalContributionsCents": 215828,
       "note": "Official market-close snapshot. Reconciled from published shares × confirmed closes: 12.12×$61.51 + 13.7×$10.80 + 59×$0.79 + 1×$150.35 = $1,090.42 (cash $0.00). MPJPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close."
+    },
+    {
+      "id": "mo-2026-12-23-close",
+      "timestamp": "2026-12-23T16:00:00-05:00",
+      "timezone": "America/New_York",
+      "valuationType": "market_close",
+      "prices": {
+        "BTCUSD": 4708293,
+        "MSTR": 6141,
+        "ASST": 1132,
+        "MPJPY": 94,
+        "SPY": 73444,
+        "GLD": 33131,
+        "SPCX": 15491
+      },
+      "sources": {
+        "BTCUSD": {
+          "name": "Coinbase Exchange BTC-USD 1-minute candle",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+          "observedAt": "2026-12-23T21:00:00.000Z",
+          "retrievedAt": "2026-12-24T01:45:31.727Z",
+          "fallbackUsed": false,
+          "note": "Exact 4:00 p.m. Eastern one-minute candle close $47,082.93"
+        },
+        "MSTR": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?interval=1d&range=1mo",
+          "observedAt": "2026-12-23T16:00:00-05:00",
+          "retrievedAt": "2026-12-24T01:45:31.727Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $61.41 (chart regularMarketPrice; daily bar not yet published)"
+        },
+        "ASST": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASST?interval=1d&range=1mo",
+          "observedAt": "2026-12-23T16:00:00-05:00",
+          "retrievedAt": "2026-12-24T01:45:31.748Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $11.32 (chart regularMarketPrice; daily bar not yet published)"
+        },
+        "MPJPY": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MPJPY?interval=1d&range=1mo",
+          "observedAt": "2026-12-23T16:00:00-05:00",
+          "retrievedAt": "2026-12-24T01:45:31.749Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $0.94"
+        },
+        "SPY": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=1mo",
+          "observedAt": "2026-12-23T16:00:00-05:00",
+          "retrievedAt": "2026-12-24T01:45:31.750Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $734.44 (chart regularMarketPrice; daily bar not yet published)"
+        },
+        "GLD": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?interval=1d&range=1mo",
+          "observedAt": "2026-12-23T16:00:00-05:00",
+          "retrievedAt": "2026-12-24T01:45:31.750Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $331.31 (chart regularMarketPrice; daily bar not yet published)"
+        },
+        "SPCX": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPCX?interval=1d&range=1mo",
+          "observedAt": "2026-12-23T16:00:00-05:00",
+          "retrievedAt": "2026-12-24T01:45:31.751Z",
+          "fallbackUsed": false,
+          "note": "Unadjusted regular-session close $154.91 (chart regularMarketPrice; daily bar not yet published)"
+        }
+      },
+      "portfolioValueCents": 110974,
+      "netExternalContributionsCents": 215828,
+      "note": "Official market-close snapshot. Reconciled from published shares × confirmed closes: 12.12×$61.41 + 13.7×$11.32 + 59×$0.94 + 1×$154.91 = $1,109.74 (cash $0.00)."
     }
   ],
   "notes": [
