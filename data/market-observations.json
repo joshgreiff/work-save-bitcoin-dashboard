@@ -5312,6 +5312,82 @@
       "portfolioValueCents": 110974,
       "netExternalContributionsCents": 215828,
       "note": "Official market-close snapshot. Reconciled from published shares × confirmed closes: 12.12×$61.41 + 13.7×$11.32 + 59×$0.94 + 1×$154.91 = $1,109.74 (cash $0.00)."
+    },
+    {
+      "id": "mo-2026-12-24-close",
+      "timestamp": "2026-12-24T16:00:00-05:00",
+      "timezone": "America/New_York",
+      "valuationType": "market_close",
+      "prices": {
+        "BTCUSD": 4854269,
+        "MSTR": 6141,
+        "ASST": 1132,
+        "MPJPY": 93,
+        "SPY": 73444,
+        "GLD": 33131,
+        "SPCX": 15491
+      },
+      "sources": {
+        "BTCUSD": {
+          "name": "Coinbase Exchange BTC-USD 1-minute candle",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+          "observedAt": "2026-12-24T21:00:00.000Z",
+          "retrievedAt": "2026-12-25T01:38:58.981Z",
+          "fallbackUsed": false,
+          "note": "Exact 4:00 p.m. Eastern one-minute candle close $48,542.69"
+        },
+        "MSTR": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?interval=1d&range=1mo",
+          "observedAt": "2026-12-24T16:00:00-05:00",
+          "retrievedAt": "2026-12-25T01:38:58.981Z",
+          "fallbackUsed": true,
+          "note": "MSTR prior close carried forward due to no reported session print. Carried 2026-12-23 unadjusted close $61.41."
+        },
+        "ASST": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASST?interval=1d&range=1mo",
+          "observedAt": "2026-12-24T16:00:00-05:00",
+          "retrievedAt": "2026-12-25T01:38:59.003Z",
+          "fallbackUsed": true,
+          "note": "ASST prior close carried forward due to no reported session print. Carried 2026-12-23 unadjusted close $11.32."
+        },
+        "MPJPY": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MPJPY?interval=1d&range=1mo",
+          "observedAt": "2026-12-24T16:00:00-05:00",
+          "retrievedAt": "2026-12-25T01:38:59.003Z",
+          "fallbackUsed": true,
+          "note": "MPJPY prior close carried forward due to no reported session print. Carried 2026-12-23 unadjusted close $0.93."
+        },
+        "SPY": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=1mo",
+          "observedAt": "2026-12-24T16:00:00-05:00",
+          "retrievedAt": "2026-12-25T01:38:59.004Z",
+          "fallbackUsed": true,
+          "note": "SPY prior close carried forward due to no reported session print. Carried 2026-12-23 unadjusted close $734.44."
+        },
+        "GLD": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?interval=1d&range=1mo",
+          "observedAt": "2026-12-24T16:00:00-05:00",
+          "retrievedAt": "2026-12-25T01:38:59.005Z",
+          "fallbackUsed": true,
+          "note": "GLD prior close carried forward due to no reported session print. Carried 2026-12-23 unadjusted close $331.31."
+        },
+        "SPCX": {
+          "name": "Yahoo Finance chart unadjusted daily close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPCX?interval=1d&range=1mo",
+          "observedAt": "2026-12-24T16:00:00-05:00",
+          "retrievedAt": "2026-12-25T01:38:59.006Z",
+          "fallbackUsed": true,
+          "note": "SPCX prior close carried forward due to no reported session print. Carried 2026-12-23 unadjusted close $154.91."
+        }
+      },
+      "portfolioValueCents": 110915,
+      "netExternalContributionsCents": 215828,
+      "note": "Official market-close snapshot. Reconciled from published shares × confirmed closes: 12.12×$61.41 + 13.7×$11.32 + 59×$0.93 + 1×$154.91 = $1,109.15 (cash $0.00). MSTR prior close carried forward due to no reported session print. ASST prior close carried forward due to no reported session print. MPJPY prior close carried forward due to no reported session print. SPCX prior close carried forward due to no reported session print. SPY prior close carried forward due to no reported session print. GLD prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but labeled components are estimated from their last available closes."
     }
   ],
   "notes": [
