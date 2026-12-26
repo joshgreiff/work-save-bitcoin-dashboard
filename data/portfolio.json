@@ -4,13 +4,13 @@
   "inceptionPublishedAt": "2026-09-16T08:00:00-04:00",
   "inceptionValuationAt": "2026-09-16T08:00:00-04:00",
   "startingPortfolioValueCents": 199991,
-  "currentValuationAt": "2026-12-24T16:00:00-05:00",
-  "currentPortfolioValueCents": 110915,
+  "currentValuationAt": "2026-12-25T16:00:00-05:00",
+  "currentPortfolioValueCents": 117460,
   "cashBalanceCents": 0,
   "dataQuality": "confirmed",
   "notes": [
-    "Official current valuation is the December 24, 2026 4:00 p.m. Eastern regular-market close: $1,109.15.",
-    "Reconciled from published shares × confirmed closes: 12.12×$61.41 + 13.7×$11.32 + 59×$0.93 + 1×$154.91 = $1,109.15 (cash $0.00).",
+    "Official current valuation is the December 25, 2026 4:00 p.m. Eastern regular-market close: $1,174.60.",
+    "Reconciled from published shares × confirmed closes: 12.12×$65.90 + 13.7×$12.15 + 59×$0.92 + 1×$155.15 = $1,174.60 (cash $0.00).",
     "MSTR prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close.",
     "ASST prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close.",
     "MPJPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close.",
@@ -18,8 +18,8 @@
     "SPY prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close.",
     "GLD prior close carried forward due to no reported session print. The total is still a valid market-close valuation, but one component is estimated from its last available close.",
     "Episode 1 remains the inception snapshot at $1,999.91 (8:00 a.m. Eastern on September 16).",
-    "Recorded since Episode 1 through the December 24, 2026 close: personal contribution of $158.37 (2026-10-02); bought 1 SPCX at $158.37 (2026-10-02). Contributions are excluded from investment P&L.",
-    "Investment P&L at December 24, 2026 close: -$1,049.13 (-48.61% vs net external contributions).",
+    "Recorded since Episode 1 through the December 25, 2026 close: personal contribution of $158.37 (2026-10-02); bought 1 SPCX at $158.37 (2026-10-02). Contributions are excluded from investment P&L.",
+    "Investment P&L at December 25, 2026 close: -$983.68 (-45.58% vs net external contributions).",
     "cashBalanceCents remains 0 pending a confirmed regular-session cash figure. Do not treat brokerage buying power as cash."
   ],
   "positions": [
@@ -29,8 +29,8 @@
       "assetClass": "common_equity",
       "shares": 12.12,
       "lookThroughEligible": true,
-      "priceCents": 6141,
-      "marketValueCents": 74429,
+      "priceCents": 6590,
+      "marketValueCents": 79871,
       "costBasisCents": null
     },
     {
@@ -39,8 +39,8 @@
       "assetClass": "common_equity",
       "shares": 13.7,
       "lookThroughEligible": true,
-      "priceCents": 1132,
-      "marketValueCents": 15508,
+      "priceCents": 1215,
+      "marketValueCents": 16646,
       "costBasisCents": null
     },
     {
@@ -51,8 +51,8 @@
       "lookThroughEligible": true,
       "underlyingTicker": "3350",
       "adrRatio": 1,
-      "priceCents": 93,
-      "marketValueCents": 5487,
+      "priceCents": 92,
+      "marketValueCents": 5428,
       "costBasisCents": null
     },
     {
@@ -61,8 +61,8 @@
       "assetClass": "common_equity",
       "shares": 1,
       "lookThroughEligible": false,
-      "priceCents": 15491,
-      "marketValueCents": 15491,
+      "priceCents": 15515,
+      "marketValueCents": 15515,
       "costBasisCents": 15837
     }
   ],
